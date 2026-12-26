@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Elissa’s “Kashf El Hisab”: A Scorching Anthem of Female Defiance on the New “ELISSAR” Album**</p>
+            <br>
+            <p>The Lebanese diva Elissa has just dropped her highly anticipated album **ELISSAR**, and the record’s most incendiary track, “Kashf El Hisab” (كشف الحساب), is already making waves. With a voice that drips confidence and a lyrical assault that refuses to sugar‑coat betrayal, the song positions Elissa as a fierce storyteller of heartbreak turned empowerment.</p>
+            <br>
+            <p>“Kashf El Hisab” opens with a striking orchestration that quickly gives way to Elissa’s unmistakable vocal timbre, delivering verses that read like a courtroom verdict against an unfaithful lover. The lyrics are unapologetically angry, laying out the emotional damage while simultaneously celebrating the singer’s newfound resolve. In a music scene where melancholy often masquerades as resignation, Elissa flips the script, turning pain into a rallying cry for anyone who’s ever been wronged.</p>
+            <br>
+            <p>The track’s placement within **ELISSAR** underscores the album’s thematic breadth: it is not merely a collection of love songs but a mosaic of personal evolution. “Kashf El Hisab” stands out as the most confrontational piece, showcasing a side of Elissa that is both vulnerable and unyielding. Listeners are invited to witness a transformation—from the quiet ache of loss to the thunderous declaration of self‑respect.</p>
+            <br>
+            <p>Critics who have previewed the album note that the song’s raw energy marks a departure from Elissa’s earlier, more restrained ballads. The production’s crisp arrangement amplifies the lyrical potency, ensuring that the message of revenge and confidence resonates beyond the chorus. It is a bold artistic statement that reaffirms Elissa’s relevance in an ever‑changing Arabic pop landscape.</p>
+            <br>
+            <p>Reflecting on the personal significance of the project, Elissa says, “Alissar is not just my real name. It carries my story, my identity, and every version of myself that I have been and will become.”</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>**Elissa’s New Album “ELISSAR”: Because One More Breakup Needed a Soundtrack**</p>
+            <br>
+            <p>Lebanese pop veteran Elissa has once again decided that personal drama makes for good marketing material, releasing her latest record, *ELISSAR*. The album’s lead‑off single, “Kashf El Hisab” (كشف الحساب), is presented as a textbook case of a “bold and unapologetic female voice” confronting betrayal.</p>
+            <br>
+            <p>The track’s lyrical content is described in press releases as a “strong sense of anger, confidence, and revenge,” positioning it as one of the most striking entries on the record. In other words, the song is a neatly packaged emotional audit that promises listeners a tidy reconciliation of hurt through catchy choruses.</p>
+            <br>
+            <p>Critics who have taken the time to listen note that the production follows the same formula that has sustained Elissa’s career for years: polished instrumentation, glossy vocal layering, and a narrative arc that moves swiftly from heartbreak to empowerment without any of the messy, inconvenient nuances of real life.</p>
+            <br>
+            <p>Fans, meanwhile, can look forward to the comforting certainty that the album’s title, *ELISSAR*, will now appear on streaming platforms, playlists, and the occasional “best of the year” list, ensuring that the artist’s personal evolution is catalogued alongside her commercial milestones.</p>
+            <br>
+            <p>“Alissar is not just my real name. It carries my story, my identity, and every version of myself that I have been and will become.” – Elissa.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
